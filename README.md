@@ -1,17 +1,1 @@
-# RAG â€” Email Agent + Chatbot
-
-Two small RAG experiments: one answers emails, one chats with docs.
-
-What is inside:
-- `email-agent/` â€” drafts replies from your inbox context
-- `rag-chatbot/` â€” ask questions over uploaded text
-- `agent-dashboard.jsx` / `rag-chatbot.jsx` â€” quick UI demos
-
-Stack: Python, LangChain, OpenAI / OpenRouter, React
-
-Run it:
-```bash
-cd rag-chatbot
-pip install -r requirements.txt
-python main.py
-```
+A retrieval-augmented generation chatbot that answers questions over uploaded documents. Built with Python, LangChain and OpenAI/OpenRouter, with a React UI demo. The repo also includes a companion email agent that drafts replies from inbox context.
